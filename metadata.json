@@ -1,0 +1,6 @@
+{
+  "name": "KOPKAR AL-FALAH — Toko Buku Pelajaran Sekolah",
+  "description": "Website penjualan buku pelajaran sekolah jenjang Ibtida', Diniyah, Tsanawiyah, dan Aliyah oleh KOPKAR AL-FALAH. Buku mata pelajaran umum Kurikulum Merdeka (K-21), lengkap dengan keranjang belanja dan diskon pembelian kolektif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
